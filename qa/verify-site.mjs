@@ -32,6 +32,11 @@ const TYPES = {
 };
 
 const normalizeUrl = (value) => String(value || "").replace(/\/+$/, "");
+// Personal and internal names that must not appear in shipped files or pages.
+// Written with character classes so this file stays clean under the same scan.
+const REMOVED_NAMES = /n[i]k|cl[a]rk|m[a]v|b[u]ffy|w[i]zard|sl[i]der|co[u]gar|w[a]rl[o]ck|h[o]ndo|g[o]ose|ph[o]enix/i;
+const SHIPPED_EXT = new Set([".html", ".js", ".mjs", ".css", ".json"]);
+const SKIP_DIRS = new Set(["node_modules", ".git"]);
 const failures = [];
 const fail = (message) => {
   failures.push(message);
@@ -86,6 +91,22 @@ async function checkExternal(href) {
   }
 }
 
+// Scan the shipped text files for removed personal or internal names.
+async function scanShippedFiles(dir) {
+  const entries = await fs.readdir(dir, { withFileTypes: true });
+  for (const entry of entries) {
+    if (entry.isDirectory()) {
+      if (!SKIP_DIRS.has(entry.name)) await scanShippedFiles(path.join(dir, entry.name));
+      continue;
+    }
+    if (!SHIPPED_EXT.has(path.extname(entry.name))) continue;
+    const file = path.join(dir, entry.name);
+    const text = await fs.readFile(file, "utf8");
+    if (REMOVED_NAMES.test(text)) fail(`file ${path.relative(ROOT, file)} contains a removed personal or internal name`);
+  }
+}
+await scanShippedFiles(ROOT);
+
 const server = await startServer();
 const { port } = server.address();
 const BASE = `http://127.0.0.1:${port}/`;
@@ -122,7 +143,7 @@ const viewports = [
   { name: "phone", width: 390, height: 844, screenshot: true },
   { name: "desktop", width: 1280, height: 800, screenshot: false }
 ];
-const screenshotPages = new Set(["index.html", "privacy.html", "terms.html"]);
+
 const allInternal = new Map();
 const allExternal = new Map();
 
@@ -271,6 +292,7 @@ for (const pageName of PAGES) {
     if (!focusCheck.ok) fail(`${tag}: focus outline not visible ${JSON.stringify(focusCheck)}`);
     if (pageName === "index.html" && !data.images.some((img) => img.alt)) fail(`${tag}: no image has alt text`);
     if (/h[u]b/i.test(data.htmlText)) fail(`${tag}: public page markup contains a removed internal app name`);
+    if (REMOVED_NAMES.test(data.htmlText)) fail(`${tag}: public page markup contains a removed personal or internal name`);
 
     // App links must use the values in site-data.js.
     const appLinks = data.links.filter((link) => link.app);
@@ -325,16 +347,9 @@ for (const pageName of PAGES) {
       window.scrollTo(0, 0);
     });
     const shotBase = pageName === "index.html" ? "home" : pageName.replace(".html", "");
-    if (viewport.screenshot && (screenshotPages.has(pageName) || pageName === "support.html")) {
-      const shot = path.join(OUT, `${shotBase}-${viewport.width}.png`);
-      await page.screenshot({ path: shot, fullPage: true });
-      report.screenshots.push(path.relative(ROOT, shot));
-    }
-    if (viewport.name === "desktop" && pageName === "index.html") {
-      const shot = path.join(OUT, `${shotBase}-${viewport.width}.png`);
-      await page.screenshot({ path: shot, fullPage: true });
-      report.screenshots.push(path.relative(ROOT, shot));
-    }
+    const shot = path.join(OUT, `${shotBase}-${viewport.width}.png`);
+    await page.screenshot({ path: shot, fullPage: true });
+    report.screenshots.push(path.relative(ROOT, shot));
 
     report.pages[pageName][viewport.name] = {
       url: BASE + pageName,

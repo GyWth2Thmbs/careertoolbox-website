@@ -19,7 +19,7 @@ window.CAREER_TOOLBOX = {
     }
   },
 
-  // Support email confirmed by Mav. Set contactEmailIsPlaceholder to true
+  // Support email confirmed by Career Toolbox Apps. Set contactEmailIsPlaceholder to true
   // only if the address must be temporarily shown as plain text.
   contactEmail: "support@careertoolboxapps.com",
   contactEmailIsPlaceholder: false
