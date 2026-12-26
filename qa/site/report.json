@@ -1,10 +1,10 @@
 {
-  "startedAt": "2026-12-26T23:32:02.190Z",
-  "base": "http://127.0.0.1:37735/",
+  "startedAt": "2026-12-26T23:45:01.692Z",
+  "base": "http://127.0.0.1:37353/",
   "pages": {
     "index.html": {
       "phone": {
-        "url": "http://127.0.0.1:37735/index.html",
+        "url": "http://127.0.0.1:37353/index.html",
         "status": 200,
         "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
         "h1s": [
@@ -98,7 +98,7 @@
         ]
       },
       "desktop": {
-        "url": "http://127.0.0.1:37735/index.html",
+        "url": "http://127.0.0.1:37353/index.html",
         "status": 200,
         "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
         "h1s": [
@@ -194,7 +194,7 @@
     },
     "privacy.html": {
       "phone": {
-        "url": "http://127.0.0.1:37735/privacy.html",
+        "url": "http://127.0.0.1:37353/privacy.html",
         "status": 200,
         "title": "Privacy | Career Toolbox",
         "h1s": [
@@ -245,7 +245,7 @@
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:37735/privacy.html",
+        "url": "http://127.0.0.1:37353/privacy.html",
         "status": 200,
         "title": "Privacy | Career Toolbox",
         "h1s": [
@@ -298,7 +298,7 @@
     },
     "terms.html": {
       "phone": {
-        "url": "http://127.0.0.1:37735/terms.html",
+        "url": "http://127.0.0.1:37353/terms.html",
         "status": 200,
         "title": "Terms of Use | Career Toolbox",
         "h1s": [
@@ -349,7 +349,7 @@
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:37735/terms.html",
+        "url": "http://127.0.0.1:37353/terms.html",
         "status": 200,
         "title": "Terms of Use | Career Toolbox",
         "h1s": [
@@ -389,7 +389,7 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [
           "support@careertoolboxapps.com"
@@ -402,7 +402,7 @@
     },
     "support.html": {
       "phone": {
-        "url": "http://127.0.0.1:37735/support.html",
+        "url": "http://127.0.0.1:37353/support.html",
         "status": 200,
         "title": "Support | Career Toolbox",
         "h1s": [
@@ -442,7 +442,7 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [
           "support@careertoolboxapps.com"
@@ -453,7 +453,7 @@
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:37735/support.html",
+        "url": "http://127.0.0.1:37353/support.html",
         "status": 200,
         "title": "Support | Career Toolbox",
         "h1s": [
@@ -610,7 +610,7 @@
     }
   ],
   "summary": {
-    "finishedAt": "2026-12-26T23:32:12.141Z",
+    "finishedAt": "2026-12-26T23:45:13.224Z",
     "pagesChecked": 4,
     "viewports": [
       "390x844",
