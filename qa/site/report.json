@@ -1,0 +1,661 @@
+{
+  "startedAt": "2026-12-26T21:57:02.742Z",
+  "base": "http://127.0.0.1:33711/",
+  "pages": {
+    "index.html": {
+      "phone": {
+        "url": "http://127.0.0.1:33711/index.html",
+        "status": 200,
+        "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
+        "h1s": [
+          "YOUR EXPERIENCE. YOUR KNOWLEDGE. YOUR CAREER."
+        ],
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        },
+        "images": [
+          {
+            "src": "assets/img/icon-192.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 192,
+            "naturalHeight": 192
+          },
+          {
+            "src": "assets/img/career-toolbox-logo.webp",
+            "alt": "Career Toolbox logo: a copper and silver toolbox with the letters CT",
+            "loaded": true,
+            "naturalWidth": 1200,
+            "naturalHeight": 522
+          },
+          {
+            "src": "assets/img/career-toolbox-logo.webp",
+            "alt": "Career Toolbox copper and silver logo with the CT toolbox",
+            "loaded": true,
+            "naturalWidth": 1200,
+            "naturalHeight": 522
+          },
+          {
+            "src": "assets/img/app-hvac.webp",
+            "alt": "Career Toolbox HVAC app logo: an orange HVAC badge with a snowflake and flame",
+            "loaded": true,
+            "naturalWidth": 372,
+            "naturalHeight": 248
+          },
+          {
+            "src": "assets/img/app-plumbing.webp",
+            "alt": "Career Toolbox Plumbing app logo: a blue Plumbing badge with a faucet",
+            "loaded": true,
+            "naturalWidth": 372,
+            "naturalHeight": 248
+          },
+          {
+            "src": "assets/img/app-electrical.webp",
+            "alt": "Career Toolbox Electrical app logo: a yellow Electrical badge with a lightning bolt",
+            "loaded": true,
+            "naturalWidth": 372,
+            "naturalHeight": 248
+          },
+          {
+            "src": "assets/img/icon-32.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 32,
+            "naturalHeight": 32
+          }
+        ],
+        "interactiveCount": 21,
+        "minTargetHeight": 44,
+        "smallTargets": [],
+        "overflow": [],
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "externalRequests": [],
+        "focusCheck": {
+          "ok": true,
+          "element": "a",
+          "text": "Skip to main content",
+          "outline": "solid 3px rgb(4, 18, 31)"
+        },
+        "contactSlots": [],
+        "placeholderNotesVisible": 0,
+        "appLinks": [
+          {
+            "app": "hub",
+            "href": "https://career-toolbox-hub.vercel.app/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "app": "hvac",
+            "href": "https://equipment-tracker-tau.vercel.app/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "app": "plumbing",
+            "href": "https://plumbing-helper.vercel.app/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "app": "electrical",
+            "href": "https://electrician-helper.vercel.app/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ]
+      },
+      "desktop": {
+        "url": "http://127.0.0.1:33711/index.html",
+        "status": 200,
+        "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
+        "h1s": [
+          "YOUR EXPERIENCE. YOUR KNOWLEDGE. YOUR CAREER."
+        ],
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        },
+        "images": [
+          {
+            "src": "assets/img/icon-192.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 192,
+            "naturalHeight": 192
+          },
+          {
+            "src": "assets/img/career-toolbox-logo.webp",
+            "alt": "Career Toolbox logo: a copper and silver toolbox with the letters CT",
+            "loaded": true,
+            "naturalWidth": 1200,
+            "naturalHeight": 522
+          },
+          {
+            "src": "assets/img/career-toolbox-logo.webp",
+            "alt": "Career Toolbox copper and silver logo with the CT toolbox",
+            "loaded": true,
+            "naturalWidth": 1200,
+            "naturalHeight": 522
+          },
+          {
+            "src": "assets/img/app-hvac.webp",
+            "alt": "Career Toolbox HVAC app logo: an orange HVAC badge with a snowflake and flame",
+            "loaded": true,
+            "naturalWidth": 372,
+            "naturalHeight": 248
+          },
+          {
+            "src": "assets/img/app-plumbing.webp",
+            "alt": "Career Toolbox Plumbing app logo: a blue Plumbing badge with a faucet",
+            "loaded": true,
+            "naturalWidth": 372,
+            "naturalHeight": 248
+          },
+          {
+            "src": "assets/img/app-electrical.webp",
+            "alt": "Career Toolbox Electrical app logo: a yellow Electrical badge with a lightning bolt",
+            "loaded": true,
+            "naturalWidth": 372,
+            "naturalHeight": 248
+          },
+          {
+            "src": "assets/img/icon-32.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 32,
+            "naturalHeight": 32
+          }
+        ],
+        "interactiveCount": 21,
+        "minTargetHeight": 44,
+        "smallTargets": [],
+        "overflow": [],
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "externalRequests": [],
+        "focusCheck": {
+          "ok": true,
+          "element": "a",
+          "text": "Skip to main content",
+          "outline": "solid 3px rgb(4, 18, 31)"
+        },
+        "contactSlots": [],
+        "placeholderNotesVisible": 0,
+        "appLinks": [
+          {
+            "app": "hub",
+            "href": "https://career-toolbox-hub.vercel.app/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "app": "hvac",
+            "href": "https://equipment-tracker-tau.vercel.app/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "app": "plumbing",
+            "href": "https://plumbing-helper.vercel.app/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "app": "electrical",
+            "href": "https://electrician-helper.vercel.app/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ]
+      }
+    },
+    "privacy.html": {
+      "phone": {
+        "url": "http://127.0.0.1:33711/privacy.html",
+        "status": 200,
+        "title": "Privacy | Career Toolbox",
+        "h1s": [
+          "PRIVACY, IN PLAIN WORDS"
+        ],
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        },
+        "images": [
+          {
+            "src": "assets/img/icon-192.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 192,
+            "naturalHeight": 192
+          },
+          {
+            "src": "assets/img/icon-32.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 32,
+            "naturalHeight": 32
+          }
+        ],
+        "interactiveCount": 14,
+        "minTargetHeight": 44,
+        "smallTargets": [],
+        "overflow": [],
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "externalRequests": [],
+        "focusCheck": {
+          "ok": true,
+          "element": "a",
+          "text": "Skip to main content",
+          "outline": "solid 3px rgb(4, 18, 31)"
+        },
+        "contactSlots": [
+          "support@placeholder.invalid"
+        ],
+        "placeholderNotesVisible": 1,
+        "appLinks": []
+      },
+      "desktop": {
+        "url": "http://127.0.0.1:33711/privacy.html",
+        "status": 200,
+        "title": "Privacy | Career Toolbox",
+        "h1s": [
+          "PRIVACY, IN PLAIN WORDS"
+        ],
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        },
+        "images": [
+          {
+            "src": "assets/img/icon-192.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 192,
+            "naturalHeight": 192
+          },
+          {
+            "src": "assets/img/icon-32.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 32,
+            "naturalHeight": 32
+          }
+        ],
+        "interactiveCount": 14,
+        "minTargetHeight": 19,
+        "smallTargets": [],
+        "overflow": [],
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "externalRequests": [],
+        "focusCheck": {
+          "ok": true,
+          "element": "a",
+          "text": "Skip to main content",
+          "outline": "solid 3px rgb(4, 18, 31)"
+        },
+        "contactSlots": [
+          "support@placeholder.invalid"
+        ],
+        "placeholderNotesVisible": 1,
+        "appLinks": []
+      }
+    },
+    "terms.html": {
+      "phone": {
+        "url": "http://127.0.0.1:33711/terms.html",
+        "status": 200,
+        "title": "Terms of Use | Career Toolbox",
+        "h1s": [
+          "TERMS OF USE"
+        ],
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        },
+        "images": [
+          {
+            "src": "assets/img/icon-192.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 192,
+            "naturalHeight": 192
+          },
+          {
+            "src": "assets/img/icon-32.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 32,
+            "naturalHeight": 32
+          }
+        ],
+        "interactiveCount": 14,
+        "minTargetHeight": 44,
+        "smallTargets": [],
+        "overflow": [],
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "externalRequests": [],
+        "focusCheck": {
+          "ok": true,
+          "element": "a",
+          "text": "Skip to main content",
+          "outline": "solid 3px rgb(4, 18, 31)"
+        },
+        "contactSlots": [
+          "support@placeholder.invalid"
+        ],
+        "placeholderNotesVisible": 1,
+        "appLinks": []
+      },
+      "desktop": {
+        "url": "http://127.0.0.1:33711/terms.html",
+        "status": 200,
+        "title": "Terms of Use | Career Toolbox",
+        "h1s": [
+          "TERMS OF USE"
+        ],
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        },
+        "images": [
+          {
+            "src": "assets/img/icon-192.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 192,
+            "naturalHeight": 192
+          },
+          {
+            "src": "assets/img/icon-32.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 32,
+            "naturalHeight": 32
+          }
+        ],
+        "interactiveCount": 14,
+        "minTargetHeight": 19,
+        "smallTargets": [],
+        "overflow": [],
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "externalRequests": [],
+        "focusCheck": {
+          "ok": true,
+          "element": "a",
+          "text": "Skip to main content",
+          "outline": "solid 3px rgb(4, 18, 31)"
+        },
+        "contactSlots": [
+          "support@placeholder.invalid"
+        ],
+        "placeholderNotesVisible": 1,
+        "appLinks": []
+      }
+    },
+    "support.html": {
+      "phone": {
+        "url": "http://127.0.0.1:33711/support.html",
+        "status": 200,
+        "title": "Support | Career Toolbox",
+        "h1s": [
+          "NEED A HAND?"
+        ],
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        },
+        "images": [
+          {
+            "src": "assets/img/icon-192.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 192,
+            "naturalHeight": 192
+          },
+          {
+            "src": "assets/img/icon-32.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 32,
+            "naturalHeight": 32
+          }
+        ],
+        "interactiveCount": 14,
+        "minTargetHeight": 44,
+        "smallTargets": [],
+        "overflow": [],
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "externalRequests": [],
+        "focusCheck": {
+          "ok": true,
+          "element": "a",
+          "text": "Skip to main content",
+          "outline": "solid 3px rgb(4, 18, 31)"
+        },
+        "contactSlots": [
+          "support@placeholder.invalid"
+        ],
+        "placeholderNotesVisible": 1,
+        "appLinks": []
+      },
+      "desktop": {
+        "url": "http://127.0.0.1:33711/support.html",
+        "status": 200,
+        "title": "Support | Career Toolbox",
+        "h1s": [
+          "NEED A HAND?"
+        ],
+        "landmarks": {
+          "header": 1,
+          "main": 1,
+          "footer": 1,
+          "nav": 2
+        },
+        "images": [
+          {
+            "src": "assets/img/icon-192.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 192,
+            "naturalHeight": 192
+          },
+          {
+            "src": "assets/img/icon-32.png",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 32,
+            "naturalHeight": 32
+          }
+        ],
+        "interactiveCount": 14,
+        "minTargetHeight": 19,
+        "smallTargets": [],
+        "overflow": [],
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "externalRequests": [],
+        "focusCheck": {
+          "ok": true,
+          "element": "a",
+          "text": "Skip to main content",
+          "outline": "solid 3px rgb(4, 18, 31)"
+        },
+        "contactSlots": [
+          "support@placeholder.invalid"
+        ],
+        "placeholderNotesVisible": 1,
+        "appLinks": []
+      }
+    }
+  },
+  "screenshots": [
+    "qa/site/home-390.png",
+    "qa/site/home-1280.png",
+    "qa/site/privacy-390.png",
+    "qa/site/terms-390.png",
+    "qa/site/support-390.png"
+  ],
+  "internalLinks": [
+    {
+      "href": "/index.html#main",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/index.html",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/index.html#apps",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/index.html#story",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/privacy.html",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/terms.html",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/support.html",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/privacy.html#main",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/terms.html#main",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    },
+    {
+      "href": "/support.html#main",
+      "status": 200,
+      "hashOk": true,
+      "ok": true
+    }
+  ],
+  "externalLinks": [
+    {
+      "href": "https://career-toolbox-hub.vercel.app/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "from": "index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "href": "https://equipment-tracker-tau.vercel.app/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "from": "index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "href": "https://plumbing-helper.vercel.app/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "from": "index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "href": "https://electrician-helper.vercel.app/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "from": "index.html",
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "summary": {
+    "finishedAt": "2026-12-26T21:57:11.657Z",
+    "pagesChecked": 4,
+    "viewports": [
+      "390x844",
+      "1280x800"
+    ],
+    "internalLinksChecked": 10,
+    "externalLinksChecked": 4,
+    "screenshots": 5,
+    "failures": 0,
+    "ok": true
+  },
+  "config": {
+    "apps": {
+      "hub": {
+        "name": "Career Toolbox Hub",
+        "url": "https://career-toolbox-hub.vercel.app"
+      },
+      "hvac": {
+        "name": "Career Toolbox HVAC",
+        "url": "https://equipment-tracker-tau.vercel.app"
+      },
+      "plumbing": {
+        "name": "Career Toolbox Plumbing",
+        "url": "https://plumbing-helper.vercel.app"
+      },
+      "electrical": {
+        "name": "Career Toolbox Electrical",
+        "url": "https://electrician-helper.vercel.app"
+      }
+    },
+    "contactEmail": "support@placeholder.invalid",
+    "contactEmailIsPlaceholder": true
+  },
+  "failures": []
+}
