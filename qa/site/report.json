@@ -1,10 +1,10 @@
 {
-  "startedAt": "2026-12-26T22:20:54.516Z",
-  "base": "http://127.0.0.1:45967/",
+  "startedAt": "2026-12-26T22:36:20.341Z",
+  "base": "http://127.0.0.1:36771/",
   "pages": {
     "index.html": {
       "phone": {
-        "url": "http://127.0.0.1:45967/index.html",
+        "url": "http://127.0.0.1:36771/index.html",
         "status": 200,
         "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
         "h1s": [
@@ -27,13 +27,6 @@
           {
             "src": "assets/img/career-toolbox-logo.webp",
             "alt": "Career Toolbox logo: a copper and silver toolbox with the letters CT",
-            "loaded": true,
-            "naturalWidth": 1200,
-            "naturalHeight": 522
-          },
-          {
-            "src": "assets/img/career-toolbox-logo.webp",
-            "alt": "Career Toolbox copper and silver logo with the CT toolbox",
             "loaded": true,
             "naturalWidth": 1200,
             "naturalHeight": 522
@@ -67,7 +60,7 @@
             "naturalHeight": 32
           }
         ],
-        "interactiveCount": 21,
+        "interactiveCount": 20,
         "minTargetHeight": 44,
         "smallTargets": [],
         "overflow": [],
@@ -79,17 +72,11 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [],
         "mailtoLinks": [],
         "appLinks": [
-          {
-            "app": "hub",
-            "href": "https://career-toolbox-hub.vercel.app/",
-            "target": "_blank",
-            "rel": "noopener noreferrer"
-          },
           {
             "app": "hvac",
             "href": "https://equipment-tracker-tau.vercel.app/",
@@ -111,7 +98,7 @@
         ]
       },
       "desktop": {
-        "url": "http://127.0.0.1:45967/index.html",
+        "url": "http://127.0.0.1:36771/index.html",
         "status": 200,
         "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
         "h1s": [
@@ -134,13 +121,6 @@
           {
             "src": "assets/img/career-toolbox-logo.webp",
             "alt": "Career Toolbox logo: a copper and silver toolbox with the letters CT",
-            "loaded": true,
-            "naturalWidth": 1200,
-            "naturalHeight": 522
-          },
-          {
-            "src": "assets/img/career-toolbox-logo.webp",
-            "alt": "Career Toolbox copper and silver logo with the CT toolbox",
             "loaded": true,
             "naturalWidth": 1200,
             "naturalHeight": 522
@@ -174,7 +154,7 @@
             "naturalHeight": 32
           }
         ],
-        "interactiveCount": 21,
+        "interactiveCount": 20,
         "minTargetHeight": 44,
         "smallTargets": [],
         "overflow": [],
@@ -186,17 +166,11 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [],
         "mailtoLinks": [],
         "appLinks": [
-          {
-            "app": "hub",
-            "href": "https://career-toolbox-hub.vercel.app/",
-            "target": "_blank",
-            "rel": "noopener noreferrer"
-          },
           {
             "app": "hvac",
             "href": "https://equipment-tracker-tau.vercel.app/",
@@ -220,7 +194,7 @@
     },
     "privacy.html": {
       "phone": {
-        "url": "http://127.0.0.1:45967/privacy.html",
+        "url": "http://127.0.0.1:36771/privacy.html",
         "status": 200,
         "title": "Privacy | Career Toolbox",
         "h1s": [
@@ -271,7 +245,7 @@
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:45967/privacy.html",
+        "url": "http://127.0.0.1:36771/privacy.html",
         "status": 200,
         "title": "Privacy | Career Toolbox",
         "h1s": [
@@ -324,7 +298,7 @@
     },
     "terms.html": {
       "phone": {
-        "url": "http://127.0.0.1:45967/terms.html",
+        "url": "http://127.0.0.1:36771/terms.html",
         "status": 200,
         "title": "Terms of Use | Career Toolbox",
         "h1s": [
@@ -364,7 +338,7 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [
           "support@careertoolboxapps.com"
@@ -375,7 +349,7 @@
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:45967/terms.html",
+        "url": "http://127.0.0.1:36771/terms.html",
         "status": 200,
         "title": "Terms of Use | Career Toolbox",
         "h1s": [
@@ -415,7 +389,7 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [
           "support@careertoolboxapps.com"
@@ -428,7 +402,7 @@
     },
     "support.html": {
       "phone": {
-        "url": "http://127.0.0.1:45967/support.html",
+        "url": "http://127.0.0.1:36771/support.html",
         "status": 200,
         "title": "Support | Career Toolbox",
         "h1s": [
@@ -479,7 +453,7 @@
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:45967/support.html",
+        "url": "http://127.0.0.1:36771/support.html",
         "status": 200,
         "title": "Support | Career Toolbox",
         "h1s": [
@@ -519,7 +493,7 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [
           "support@careertoolboxapps.com"
@@ -602,14 +576,6 @@
   ],
   "externalLinks": [
     {
-      "href": "https://career-toolbox-hub.vercel.app/",
-      "target": "_blank",
-      "rel": "noopener noreferrer",
-      "from": "index.html",
-      "status": 200,
-      "ok": true
-    },
-    {
       "href": "https://equipment-tracker-tau.vercel.app/",
       "target": "_blank",
       "rel": "noopener noreferrer",
@@ -635,24 +601,20 @@
     }
   ],
   "summary": {
-    "finishedAt": "2026-12-26T22:21:04.231Z",
+    "finishedAt": "2026-12-26T22:36:35.191Z",
     "pagesChecked": 4,
     "viewports": [
       "390x844",
       "1280x800"
     ],
     "internalLinksChecked": 10,
-    "externalLinksChecked": 4,
+    "externalLinksChecked": 3,
     "screenshots": 5,
     "failures": 0,
     "ok": true
   },
   "config": {
     "apps": {
-      "hub": {
-        "name": "Career Toolbox Hub",
-        "url": "https://career-toolbox-hub.vercel.app"
-      },
       "hvac": {
         "name": "Career Toolbox HVAC",
         "url": "https://equipment-tracker-tau.vercel.app"

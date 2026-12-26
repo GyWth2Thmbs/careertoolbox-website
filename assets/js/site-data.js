@@ -5,10 +5,6 @@
  */
 window.CAREER_TOOLBOX = {
   apps: {
-    hub: {
-      name: "Career Toolbox Hub",
-      url: "https://career-toolbox-hub.vercel.app"
-    },
     hvac: {
       name: "Career Toolbox HVAC",
       url: "https://equipment-tracker-tau.vercel.app"

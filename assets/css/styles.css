@@ -474,7 +474,7 @@ figure {
   animation: gauge-sweep 1.15s cubic-bezier(0.2, 0.75, 0.2, 1) both;
 }
 
-.gauge__hub {
+.gauge__pivot {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -617,18 +617,6 @@ figure {
   box-shadow: 0 16px 34px rgba(0, 0, 0, 0.2);
 }
 
-.app-card--hub {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: 28px;
-  align-items: center;
-  padding: 22px 30px 22px 22px;
-  background:
-    linear-gradient(110deg, rgba(20, 55, 82, 0.95), rgba(5, 22, 37, 0.99) 68%),
-    var(--navy);
-  border-top-color: var(--copper);
-}
 
 .app-card--hvac {
   --accent: #ff8f2e;
@@ -658,14 +646,6 @@ figure {
   border-bottom: 1px solid var(--line);
 }
 
-.app-card--hub .app-card__art {
-  justify-self: center;
-  max-width: 390px;
-  aspect-ratio: auto;
-  background: transparent;
-  border-bottom: 0;
-  filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.35));
-}
 
 .app-card__body {
   display: flex;
@@ -675,10 +655,6 @@ figure {
   padding: 20px 22px 22px;
 }
 
-.app-card--hub .app-card__body {
-  gap: 10px;
-  padding: 6px 0;
-}
 
 .app-card__body h3 {
   margin: 0;
@@ -688,9 +664,6 @@ figure {
   text-transform: uppercase;
 }
 
-.app-card--hub .app-card__body h3 {
-  font-size: clamp(2.2rem, 3.6vw, 3rem);
-}
 
 .app-card__body p {
   max-width: 36ch;
@@ -700,10 +673,6 @@ figure {
   line-height: 1.55;
 }
 
-.app-card--hub .app-card__body p {
-  max-width: 43ch;
-  font-size: 1.04rem;
-}
 
 .app-card__btn {
   align-self: stretch;
@@ -725,23 +694,6 @@ figure {
   border-color: var(--accent);
 }
 
-.app-card--hub .app-card__btn {
-  align-self: flex-start;
-  width: auto;
-  min-width: 190px;
-  margin-top: 8px;
-  color: #071622;
-  background: linear-gradient(180deg, #efb083 0%, #cf7b43 100%);
-  border-color: rgba(255, 224, 198, 0.45);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 12px 26px rgba(0, 0, 0, 0.28);
-}
-
-.app-card--hub .app-card__btn:hover,
-.app-card--hub .app-card__btn:focus-visible {
-  color: #071622;
-  background: linear-gradient(180deg, #ffd0ab 0%, #e18d55 100%);
-  border-color: rgba(255, 224, 198, 0.65);
-}
 
 /* Story */
 
@@ -1118,19 +1070,6 @@ figure {
     gap: 14px;
   }
 
-  .app-card--hub {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 4px;
-    padding: 18px 22px 22px;
-  }
-
-  .app-card--hub .app-card__art {
-    max-width: 340px;
-  }
-
-  .app-card--hub .app-card__body {
-    padding: 0;
-  }
 
   .app-card__body {
     padding: 16px 16px 18px;

@@ -16,7 +16,6 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "qa", "site");
 const PAGES = ["index.html", "privacy.html", "terms.html", "support.html"];
 const EXPECTED_APPS = {
-  hub: "https://career-toolbox-hub.vercel.app",
   hvac: "https://equipment-tracker-tau.vercel.app",
   plumbing: "https://plumbing-helper.vercel.app",
   electrical: "https://electrician-helper.vercel.app"
@@ -271,6 +270,7 @@ for (const pageName of PAGES) {
     if (tooSmall.length) fail(`${tag}: touch targets under 44px ${JSON.stringify(tooSmall)}`);
     if (!focusCheck.ok) fail(`${tag}: focus outline not visible ${JSON.stringify(focusCheck)}`);
     if (pageName === "index.html" && !data.images.some((img) => img.alt)) fail(`${tag}: no image has alt text`);
+    if (/h[u]b/i.test(data.htmlText)) fail(`${tag}: public page markup contains a removed internal app name`);
 
     // App links must use the values in site-data.js.
     const appLinks = data.links.filter((link) => link.app);
@@ -384,7 +384,7 @@ for (const [href] of allInternal) {
   if (!ok) fail(`internal link ${href} -> status=${status} hashOk=${hashOk}`);
 }
 
-// External link check (the four app links).
+// External link check (the three app links).
 for (const [href, info] of allExternal) {
   const result = await checkExternal(href);
   report.externalLinks.push({ ...info, ...result });
