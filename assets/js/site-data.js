@@ -23,10 +23,8 @@ window.CAREER_TOOLBOX = {
     }
   },
 
-  // PLACEHOLDER: Mav must confirm the real support address before launch.
-  // While contactEmailIsPlaceholder is true, the site shows the address as
-  // plain text (no mailto link) with a visible "placeholder" note.
-  // When the real address is ready, set the email and change the flag to false.
-  contactEmail: "support@placeholder.invalid",
-  contactEmailIsPlaceholder: true
+  // Support email confirmed by Mav. Set contactEmailIsPlaceholder to true
+  // only if the address must be temporarily shown as plain text.
+  contactEmail: "support@careertoolboxapps.com",
+  contactEmailIsPlaceholder: false
 };

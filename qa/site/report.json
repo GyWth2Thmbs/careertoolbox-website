@@ -1,10 +1,10 @@
 {
-  "startedAt": "2026-12-26T21:57:02.742Z",
-  "base": "http://127.0.0.1:33711/",
+  "startedAt": "2026-12-26T22:20:54.516Z",
+  "base": "http://127.0.0.1:45967/",
   "pages": {
     "index.html": {
       "phone": {
-        "url": "http://127.0.0.1:33711/index.html",
+        "url": "http://127.0.0.1:45967/index.html",
         "status": 200,
         "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
         "h1s": [
@@ -82,7 +82,7 @@
           "outline": "solid 3px rgb(4, 18, 31)"
         },
         "contactSlots": [],
-        "placeholderNotesVisible": 0,
+        "mailtoLinks": [],
         "appLinks": [
           {
             "app": "hub",
@@ -111,7 +111,7 @@
         ]
       },
       "desktop": {
-        "url": "http://127.0.0.1:33711/index.html",
+        "url": "http://127.0.0.1:45967/index.html",
         "status": 200,
         "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
         "h1s": [
@@ -189,7 +189,7 @@
           "outline": "solid 3px rgb(4, 18, 31)"
         },
         "contactSlots": [],
-        "placeholderNotesVisible": 0,
+        "mailtoLinks": [],
         "appLinks": [
           {
             "app": "hub",
@@ -220,7 +220,7 @@
     },
     "privacy.html": {
       "phone": {
-        "url": "http://127.0.0.1:33711/privacy.html",
+        "url": "http://127.0.0.1:45967/privacy.html",
         "status": 200,
         "title": "Privacy | Career Toolbox",
         "h1s": [
@@ -248,7 +248,7 @@
             "naturalHeight": 32
           }
         ],
-        "interactiveCount": 14,
+        "interactiveCount": 15,
         "minTargetHeight": 44,
         "smallTargets": [],
         "overflow": [],
@@ -263,13 +263,15 @@
           "outline": "solid 3px rgb(4, 18, 31)"
         },
         "contactSlots": [
-          "support@placeholder.invalid"
+          "support@careertoolboxapps.com"
         ],
-        "placeholderNotesVisible": 1,
+        "mailtoLinks": [
+          "mailto:support@careertoolboxapps.com"
+        ],
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:33711/privacy.html",
+        "url": "http://127.0.0.1:45967/privacy.html",
         "status": 200,
         "title": "Privacy | Career Toolbox",
         "h1s": [
@@ -297,7 +299,7 @@
             "naturalHeight": 32
           }
         ],
-        "interactiveCount": 14,
+        "interactiveCount": 15,
         "minTargetHeight": 19,
         "smallTargets": [],
         "overflow": [],
@@ -312,15 +314,17 @@
           "outline": "solid 3px rgb(4, 18, 31)"
         },
         "contactSlots": [
-          "support@placeholder.invalid"
+          "support@careertoolboxapps.com"
         ],
-        "placeholderNotesVisible": 1,
+        "mailtoLinks": [
+          "mailto:support@careertoolboxapps.com"
+        ],
         "appLinks": []
       }
     },
     "terms.html": {
       "phone": {
-        "url": "http://127.0.0.1:33711/terms.html",
+        "url": "http://127.0.0.1:45967/terms.html",
         "status": 200,
         "title": "Terms of Use | Career Toolbox",
         "h1s": [
@@ -348,7 +352,7 @@
             "naturalHeight": 32
           }
         ],
-        "interactiveCount": 14,
+        "interactiveCount": 15,
         "minTargetHeight": 44,
         "smallTargets": [],
         "overflow": [],
@@ -363,13 +367,15 @@
           "outline": "solid 3px rgb(4, 18, 31)"
         },
         "contactSlots": [
-          "support@placeholder.invalid"
+          "support@careertoolboxapps.com"
         ],
-        "placeholderNotesVisible": 1,
+        "mailtoLinks": [
+          "mailto:support@careertoolboxapps.com"
+        ],
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:33711/terms.html",
+        "url": "http://127.0.0.1:45967/terms.html",
         "status": 200,
         "title": "Terms of Use | Career Toolbox",
         "h1s": [
@@ -397,7 +403,7 @@
             "naturalHeight": 32
           }
         ],
-        "interactiveCount": 14,
+        "interactiveCount": 15,
         "minTargetHeight": 19,
         "smallTargets": [],
         "overflow": [],
@@ -412,15 +418,17 @@
           "outline": "solid 3px rgb(4, 18, 31)"
         },
         "contactSlots": [
-          "support@placeholder.invalid"
+          "support@careertoolboxapps.com"
         ],
-        "placeholderNotesVisible": 1,
+        "mailtoLinks": [
+          "mailto:support@careertoolboxapps.com"
+        ],
         "appLinks": []
       }
     },
     "support.html": {
       "phone": {
-        "url": "http://127.0.0.1:33711/support.html",
+        "url": "http://127.0.0.1:45967/support.html",
         "status": 200,
         "title": "Support | Career Toolbox",
         "h1s": [
@@ -448,7 +456,7 @@
             "naturalHeight": 32
           }
         ],
-        "interactiveCount": 14,
+        "interactiveCount": 15,
         "minTargetHeight": 44,
         "smallTargets": [],
         "overflow": [],
@@ -460,16 +468,18 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [
-          "support@placeholder.invalid"
+          "support@careertoolboxapps.com"
         ],
-        "placeholderNotesVisible": 1,
+        "mailtoLinks": [
+          "mailto:support@careertoolboxapps.com"
+        ],
         "appLinks": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:33711/support.html",
+        "url": "http://127.0.0.1:45967/support.html",
         "status": 200,
         "title": "Support | Career Toolbox",
         "h1s": [
@@ -497,7 +507,7 @@
             "naturalHeight": 32
           }
         ],
-        "interactiveCount": 14,
+        "interactiveCount": 15,
         "minTargetHeight": 19,
         "smallTargets": [],
         "overflow": [],
@@ -512,9 +522,11 @@
           "outline": "solid 3px rgb(4, 18, 31)"
         },
         "contactSlots": [
-          "support@placeholder.invalid"
+          "support@careertoolboxapps.com"
         ],
-        "placeholderNotesVisible": 1,
+        "mailtoLinks": [
+          "mailto:support@careertoolboxapps.com"
+        ],
         "appLinks": []
       }
     }
@@ -623,7 +635,7 @@
     }
   ],
   "summary": {
-    "finishedAt": "2026-12-26T21:57:11.657Z",
+    "finishedAt": "2026-12-26T22:21:04.231Z",
     "pagesChecked": 4,
     "viewports": [
       "390x844",
@@ -654,8 +666,8 @@
         "url": "https://electrician-helper.vercel.app"
       }
     },
-    "contactEmail": "support@placeholder.invalid",
-    "contactEmailIsPlaceholder": true
+    "contactEmail": "support@careertoolboxapps.com",
+    "contactEmailIsPlaceholder": false
   },
   "failures": []
 }

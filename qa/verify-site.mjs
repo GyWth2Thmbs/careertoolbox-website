@@ -233,7 +233,7 @@ for (const pageName of PAGES) {
         interactive,
         links,
         contactSlots: [...document.querySelectorAll("[data-contact-email]")].map((el) => el.textContent.trim()),
-        placeholderNotesVisible: [...document.querySelectorAll("[data-contact-placeholder]")].filter(visible).length,
+        htmlText: document.documentElement.outerHTML,
         mailtoLinks: [...document.querySelectorAll('a[href^="mailto:"]')].map((a) => a.getAttribute("href"))
       };
     });
@@ -294,12 +294,19 @@ for (const pageName of PAGES) {
     }
 
     if (report.config?.contactEmailIsPlaceholder) {
-      if (data.mailtoLinks.some((href) => href.includes("placeholder.invalid"))) {
-        fail(`${tag}: placeholder email is exposed as a mailto link`);
+      if (data.mailtoLinks.length) fail(`${tag}: contact email is not confirmed but mailto links exist`);
+    } else if (report.config?.contactEmail) {
+      const expectedMailto = `mailto:${report.config.contactEmail}`;
+      if (data.contactSlots.some((text) => text !== report.config.contactEmail)) {
+        fail(`${tag}: contact email text ${JSON.stringify(data.contactSlots)} does not match ${report.config.contactEmail}`);
       }
-      if (data.contactSlots.length && data.placeholderNotesVisible === 0) {
-        fail(`${tag}: placeholder note is hidden on a page with the contact email`);
+      if (data.mailtoLinks.some((href) => href !== expectedMailto)) {
+        fail(`${tag}: unexpected mailto links ${JSON.stringify(data.mailtoLinks)}`);
       }
+      for (let i = 0; i < data.contactSlots.length; i += 1) {
+        if (!data.mailtoLinks.includes(expectedMailto)) fail(`${tag}: contact email is not a mailto link`);
+      }
+      if (/placeholder/i.test(data.htmlText)) fail(`${tag}: placeholder text remains in page markup`);
     }
 
     for (const link of data.links) {
@@ -346,7 +353,7 @@ for (const pageName of PAGES) {
       externalRequests,
       focusCheck,
       contactSlots: data.contactSlots,
-      placeholderNotesVisible: data.placeholderNotesVisible,
+      mailtoLinks: data.mailtoLinks,
       appLinks: appLinks.map((l) => ({ app: l.app, href: l.href, target: l.target, rel: l.rel }))
     };
 

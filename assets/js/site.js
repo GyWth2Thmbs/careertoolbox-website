@@ -13,18 +13,12 @@
     }
   });
 
-  // Support email: one constant, with a clear placeholder state until confirmed.
+  // Support email is rendered as a mailto link from the value in site-data.js.
   var email = config.contactEmail || "";
-  var isPlaceholder = config.contactEmailIsPlaceholder === true;
 
   document.querySelectorAll("[data-contact-email]").forEach(function (slot) {
-    slot.classList.toggle("is-placeholder", isPlaceholder);
     if (!email) {
       slot.textContent = "Support email not set yet";
-      return;
-    }
-    if (isPlaceholder) {
-      slot.textContent = email;
       return;
     }
     var link = document.createElement("a");
@@ -32,9 +26,5 @@
     link.textContent = email;
     slot.textContent = "";
     slot.appendChild(link);
-  });
-
-  document.querySelectorAll("[data-contact-placeholder]").forEach(function (note) {
-    note.hidden = !(isPlaceholder && email);
   });
 })();

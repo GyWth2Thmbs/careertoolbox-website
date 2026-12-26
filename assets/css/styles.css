@@ -1089,22 +1089,6 @@ figure {
   color: var(--copper-pale);
 }
 
-.contact-email.is-placeholder {
-  color: #ffd9b8;
-}
-
-.placeholder-note {
-  margin: 12px 0 14px;
-  color: #ffcf9e;
-  font-size: 0.92rem;
-  line-height: 1.55;
-}
-
-.placeholder-note code {
-  color: #fff;
-  font: 600 0.9em/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  overflow-wrap: anywhere;
-}
 
 /* Responsive */
 
