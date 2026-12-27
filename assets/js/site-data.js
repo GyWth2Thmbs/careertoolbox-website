@@ -7,15 +7,21 @@ window.CAREER_TOOLBOX = {
   apps: {
     hvac: {
       name: "Career Toolbox HVAC",
-      url: "https://equipment-tracker-tau.vercel.app"
+      url: "https://equipment-tracker-tau.vercel.app",
+      logo: "assets/img/app-hvac.webp",
+      logoAlt: "Career Toolbox HVAC app logo"
     },
     plumbing: {
       name: "Career Toolbox Plumbing",
-      url: "https://plumbing-helper.vercel.app"
+      url: "https://plumbing-helper.vercel.app",
+      logo: "assets/img/app-plumbing.webp",
+      logoAlt: "Career Toolbox Plumbing app logo"
     },
     electrical: {
       name: "Career Toolbox Electrical",
-      url: "https://electrician-helper.vercel.app"
+      url: "https://electrician-helper.vercel.app",
+      logo: "assets/img/app-electrical.webp",
+      logoAlt: "Career Toolbox Electrical app logo"
     }
   },
 

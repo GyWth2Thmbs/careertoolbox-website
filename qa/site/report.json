@@ -1,10 +1,10 @@
 {
-  "startedAt": "2026-12-27T00:00:03.025Z",
-  "base": "http://127.0.0.1:43719/",
+  "startedAt": "2026-12-27T00:23:21.100Z",
+  "base": "http://127.0.0.1:46423/",
   "pages": {
     "index.html": {
       "phone": {
-        "url": "http://127.0.0.1:43719/index.html",
+        "url": "http://127.0.0.1:46423/index.html",
         "status": 200,
         "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
         "h1s": [
@@ -58,6 +58,13 @@
             "loaded": true,
             "naturalWidth": 32,
             "naturalHeight": 32
+          },
+          {
+            "src": "assets/img/app-hvac.webp",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 372,
+            "naturalHeight": 248
           }
         ],
         "interactiveCount": 22,
@@ -76,29 +83,29 @@
         },
         "contactSlots": [],
         "mailtoLinks": [],
-        "appLinks": [
+        "installButtons": [
           {
-            "app": "hvac",
-            "href": "https://equipment-tracker-tau.vercel.app/",
-            "target": "_blank",
-            "rel": "noopener noreferrer"
+            "key": "hvac",
+            "tag": "button",
+            "text": "Open HVAC",
+            "ariaHaspopup": "dialog"
           },
           {
-            "app": "plumbing",
-            "href": "https://plumbing-helper.vercel.app/",
-            "target": "_blank",
-            "rel": "noopener noreferrer"
+            "key": "plumbing",
+            "tag": "button",
+            "text": "Open Plumbing",
+            "ariaHaspopup": "dialog"
           },
           {
-            "app": "electrical",
-            "href": "https://electrician-helper.vercel.app/",
-            "target": "_blank",
-            "rel": "noopener noreferrer"
+            "key": "electrical",
+            "tag": "button",
+            "text": "Open Electrical",
+            "ariaHaspopup": "dialog"
           }
         ]
       },
       "desktop": {
-        "url": "http://127.0.0.1:43719/index.html",
+        "url": "http://127.0.0.1:46423/index.html",
         "status": 200,
         "title": "Career Toolbox | Your Experience. Your Knowledge. Your Career.",
         "h1s": [
@@ -152,6 +159,13 @@
             "loaded": true,
             "naturalWidth": 32,
             "naturalHeight": 32
+          },
+          {
+            "src": "assets/img/app-hvac.webp",
+            "alt": "",
+            "loaded": true,
+            "naturalWidth": 372,
+            "naturalHeight": 248
           }
         ],
         "interactiveCount": 22,
@@ -170,31 +184,31 @@
         },
         "contactSlots": [],
         "mailtoLinks": [],
-        "appLinks": [
+        "installButtons": [
           {
-            "app": "hvac",
-            "href": "https://equipment-tracker-tau.vercel.app/",
-            "target": "_blank",
-            "rel": "noopener noreferrer"
+            "key": "hvac",
+            "tag": "button",
+            "text": "Open HVAC",
+            "ariaHaspopup": "dialog"
           },
           {
-            "app": "plumbing",
-            "href": "https://plumbing-helper.vercel.app/",
-            "target": "_blank",
-            "rel": "noopener noreferrer"
+            "key": "plumbing",
+            "tag": "button",
+            "text": "Open Plumbing",
+            "ariaHaspopup": "dialog"
           },
           {
-            "app": "electrical",
-            "href": "https://electrician-helper.vercel.app/",
-            "target": "_blank",
-            "rel": "noopener noreferrer"
+            "key": "electrical",
+            "tag": "button",
+            "text": "Open Electrical",
+            "ariaHaspopup": "dialog"
           }
         ]
       }
     },
     "privacy.html": {
       "phone": {
-        "url": "http://127.0.0.1:43719/privacy.html",
+        "url": "http://127.0.0.1:46423/privacy.html",
         "status": 200,
         "title": "Privacy | Career Toolbox",
         "h1s": [
@@ -234,7 +248,7 @@
           "ok": true,
           "element": "a",
           "text": "Skip to main content",
-          "outline": "solid 3px rgb(4, 18, 31)"
+          "outline": "solid 3px rgb(255, 217, 184)"
         },
         "contactSlots": [
           "support@careertoolboxapps.com"
@@ -242,10 +256,10 @@
         "mailtoLinks": [
           "mailto:support@careertoolboxapps.com"
         ],
-        "appLinks": []
+        "installButtons": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:43719/privacy.html",
+        "url": "http://127.0.0.1:46423/privacy.html",
         "status": 200,
         "title": "Privacy | Career Toolbox",
         "h1s": [
@@ -293,12 +307,12 @@
         "mailtoLinks": [
           "mailto:support@careertoolboxapps.com"
         ],
-        "appLinks": []
+        "installButtons": []
       }
     },
     "terms.html": {
       "phone": {
-        "url": "http://127.0.0.1:43719/terms.html",
+        "url": "http://127.0.0.1:46423/terms.html",
         "status": 200,
         "title": "Terms of Use | Career Toolbox",
         "h1s": [
@@ -346,10 +360,10 @@
         "mailtoLinks": [
           "mailto:support@careertoolboxapps.com"
         ],
-        "appLinks": []
+        "installButtons": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:43719/terms.html",
+        "url": "http://127.0.0.1:46423/terms.html",
         "status": 200,
         "title": "Terms of Use | Career Toolbox",
         "h1s": [
@@ -397,12 +411,12 @@
         "mailtoLinks": [
           "mailto:support@careertoolboxapps.com"
         ],
-        "appLinks": []
+        "installButtons": []
       }
     },
     "support.html": {
       "phone": {
-        "url": "http://127.0.0.1:43719/support.html",
+        "url": "http://127.0.0.1:46423/support.html",
         "status": 200,
         "title": "Support | Career Toolbox",
         "h1s": [
@@ -450,10 +464,10 @@
         "mailtoLinks": [
           "mailto:support@careertoolboxapps.com"
         ],
-        "appLinks": []
+        "installButtons": []
       },
       "desktop": {
-        "url": "http://127.0.0.1:43719/support.html",
+        "url": "http://127.0.0.1:46423/support.html",
         "status": 200,
         "title": "Support | Career Toolbox",
         "h1s": [
@@ -501,12 +515,14 @@
         "mailtoLinks": [
           "mailto:support@careertoolboxapps.com"
         ],
-        "appLinks": []
+        "installButtons": []
       }
     }
   },
   "screenshots": [
+    "qa/site/install-hvac-390.png",
     "qa/site/home-390.png",
+    "qa/site/install-hvac-1280.png",
     "qa/site/home-1280.png",
     "qa/site/privacy-390.png",
     "qa/site/privacy-1280.png",
@@ -610,7 +626,7 @@
     }
   ],
   "summary": {
-    "finishedAt": "2026-12-27T00:00:13.848Z",
+    "finishedAt": "2026-12-27T00:23:33.425Z",
     "pagesChecked": 4,
     "viewports": [
       "390x844",
@@ -618,7 +634,7 @@
     ],
     "internalLinksChecked": 11,
     "externalLinksChecked": 3,
-    "screenshots": 8,
+    "screenshots": 10,
     "failures": 0,
     "ok": true
   },
@@ -626,15 +642,21 @@
     "apps": {
       "hvac": {
         "name": "Career Toolbox HVAC",
-        "url": "https://equipment-tracker-tau.vercel.app"
+        "url": "https://equipment-tracker-tau.vercel.app",
+        "logo": "assets/img/app-hvac.webp",
+        "logoAlt": "Career Toolbox HVAC app logo"
       },
       "plumbing": {
         "name": "Career Toolbox Plumbing",
-        "url": "https://plumbing-helper.vercel.app"
+        "url": "https://plumbing-helper.vercel.app",
+        "logo": "assets/img/app-plumbing.webp",
+        "logoAlt": "Career Toolbox Plumbing app logo"
       },
       "electrical": {
         "name": "Career Toolbox Electrical",
-        "url": "https://electrician-helper.vercel.app"
+        "url": "https://electrician-helper.vercel.app",
+        "logo": "assets/img/app-electrical.webp",
+        "logoAlt": "Career Toolbox Electrical app logo"
       }
     },
     "contactEmail": "support@careertoolboxapps.com",

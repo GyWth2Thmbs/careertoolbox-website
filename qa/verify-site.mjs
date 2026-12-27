@@ -230,8 +230,14 @@ for (const pageName of PAGES) {
         href: a.href,
         text: (a.innerText || a.getAttribute("aria-label") || "").replace(/\s+/g, " ").trim().slice(0, 80),
         target: a.getAttribute("target"),
-        rel: a.getAttribute("rel"),
-        app: a.getAttribute("data-app-link")
+        rel: a.getAttribute("rel")
+      }));
+
+      const installButtons = [...document.querySelectorAll("[data-install-open]")].map((el) => ({
+        key: el.getAttribute("data-install-open"),
+        tag: el.tagName.toLowerCase(),
+        text: (el.innerText || "").replace(/\s+/g, " ").trim(),
+        ariaHaspopup: el.getAttribute("aria-haspopup")
       }));
 
       const h1s = [...document.querySelectorAll("h1")].map((h) => h.innerText.replace(/\s+/g, " ").trim());
@@ -252,6 +258,7 @@ for (const pageName of PAGES) {
         clippedOverflow,
         interactive,
         links,
+        installButtons,
         contactSlots: [...document.querySelectorAll("[data-contact-email]")].map((el) => el.textContent.trim()),
         htmlText: document.documentElement.outerHTML,
         mailtoLinks: [...document.querySelectorAll('a[href^="mailto:"]')].map((a) => a.getAttribute("href"))
@@ -294,13 +301,157 @@ for (const pageName of PAGES) {
     if (/h[u]b/i.test(data.htmlText)) fail(`${tag}: public page markup contains a removed internal app name`);
     if (REMOVED_NAMES.test(data.htmlText)) fail(`${tag}: public page markup contains a removed personal or internal name`);
 
-    // App links must use the values in site-data.js.
-    const appLinks = data.links.filter((link) => link.app);
-    for (const link of appLinks) {
-      const expected = report.config?.apps?.[link.app]?.url;
-      if (normalizeUrl(link.href) !== normalizeUrl(expected)) fail(`${tag}: app link ${link.app} is ${link.href}, expected ${expected}`);
-      if (link.target !== "_blank") fail(`${tag}: app link ${link.app} does not open in a new tab`);
-      if (!String(link.rel || "").includes("noopener")) fail(`${tag}: app link ${link.app} is missing rel=noopener`);
+    // Install panel: each Open button opens one accessible dialog driven by
+    // site-data.js. The dialog links must keep the app URL, target and rel.
+    if (pageName === "index.html") {
+      if (data.installButtons.length !== Object.keys(EXPECTED_APPS).length) {
+        fail(`${tag}: expected ${Object.keys(EXPECTED_APPS).length} Open buttons, got ${JSON.stringify(data.installButtons)}`);
+      }
+      for (const key of Object.keys(EXPECTED_APPS)) {
+        const button = data.installButtons.find((item) => item.key === key);
+        if (!button) {
+          fail(`${tag}: missing Open button ${key}`);
+          continue;
+        }
+        if (button.tag !== "button") fail(`${tag}: Open ${key} is a ${button.tag}, expected a button`);
+        if (button.ariaHaspopup !== "dialog") fail(`${tag}: Open ${key} button is missing aria-haspopup="dialog"`);
+        const expectedUrl = report.config?.apps?.[key]?.url;
+        const expectedName = report.config?.apps?.[key]?.name || "";
+        const expectedLogo = report.config?.apps?.[key]?.logo || "";
+
+        await page.locator(`[data-install-open="${key}"]`).click();
+        await page.waitForTimeout(80);
+
+        const panel = await page.evaluate(() => {
+          const dialog = document.getElementById("install-panel");
+          if (!dialog) return null;
+          const clean = (value) => String(value || "").replace(/\s+/g, " ").trim();
+          const labelId = dialog.getAttribute("aria-labelledby");
+          const title = labelId ? document.getElementById(labelId) : null;
+          const linkEls = [...dialog.querySelectorAll("[data-install-link]")];
+          const art = dialog.querySelector("[data-install-art]");
+          const close = dialog.querySelector("[data-install-close]");
+          const visible = (el) => {
+            const style = getComputedStyle(el);
+            const r = el.getBoundingClientRect();
+            return style.display !== "none" && style.visibility !== "hidden" && r.width > 0 && r.height > 0;
+          };
+          const rect = dialog.getBoundingClientRect();
+          const targets = [...dialog.querySelectorAll("button, a[href]")].filter(visible).map((el) => ({
+            text: clean(el.innerText || el.getAttribute("aria-label")).slice(0, 60),
+            height: Math.round(el.getBoundingClientRect().height * 10) / 10
+          }));
+          return {
+            open: dialog.open,
+            role: dialog.getAttribute("role") || (dialog.tagName.toLowerCase() === "dialog" ? "dialog" : ""),
+            labelledBy: Boolean(labelId && title),
+            titleText: title ? clean(title.textContent) : "",
+            links: linkEls.map((el) => ({
+              href: el.href,
+              target: el.getAttribute("target"),
+              rel: el.getAttribute("rel"),
+              text: clean(el.innerText)
+            })),
+            artSrc: art ? art.getAttribute("src") : null,
+            artAlt: art ? clean(art.getAttribute("alt")) : "",
+            artLoaded: art ? Boolean(art.complete && art.naturalWidth > 0) : false,
+            closeLabel: close ? clean(close.innerText || close.getAttribute("aria-label")) : "",
+            focusInside: Boolean(document.activeElement && dialog.contains(document.activeElement)),
+            scrollsSideways: dialog.scrollWidth > dialog.clientWidth + 1,
+            offscreen: rect.left < -1 || rect.right > window.innerWidth + 1,
+            targets
+          };
+        });
+
+        if (!panel) {
+          fail(`${tag}: install panel is missing`);
+          continue;
+        }
+        if (!panel.open) fail(`${tag}: install panel did not open for ${key}`);
+        if (panel.role !== "dialog") fail(`${tag}: install panel is not a dialog`);
+        if (!panel.labelledBy) fail(`${tag}: install panel is missing aria-labelledby`);
+        if (!panel.titleText.toLowerCase().includes(expectedName.toLowerCase())) {
+          fail(`${tag}: panel title "${panel.titleText}" does not name ${expectedName}`);
+        }
+        if (panel.links.length !== 2) fail(`${tag}: expected 2 app links in the panel for ${key}, got ${panel.links.length}`);
+        const primary = panel.links[0];
+        const secondary = panel.links[panel.links.length - 1];
+        if (!primary || normalizeUrl(primary.href) !== normalizeUrl(expectedUrl)) {
+          fail(`${tag}: panel primary link for ${key} is ${primary?.href}, expected ${expectedUrl}`);
+        } else {
+          if (primary.target !== "_blank") fail(`${tag}: panel primary link for ${key} does not open in a new tab`);
+          if (!String(primary.rel || "").includes("noopener")) fail(`${tag}: panel primary link for ${key} is missing rel=noopener`);
+          if (!/open the app and install/i.test(primary.text)) fail(`${tag}: panel primary button text is "${primary.text}"`);
+          allExternal.set(primary.href, { href: primary.href, target: primary.target, rel: primary.rel, from: pageName });
+        }
+        if (!secondary || normalizeUrl(secondary.href) !== normalizeUrl(expectedUrl)) {
+          fail(`${tag}: panel secondary link for ${key} is ${secondary?.href}, expected ${expectedUrl}`);
+        } else {
+          if (!/just open in the browser/i.test(secondary.text)) fail(`${tag}: panel secondary link text is "${secondary.text}"`);
+          if (!String(secondary.rel || "").includes("noopener")) fail(`${tag}: panel secondary link for ${key} is missing rel=noopener`);
+        }
+        if (expectedLogo && !String(panel.artSrc || "").endsWith(expectedLogo)) {
+          fail(`${tag}: panel logo for ${key} is ${panel.artSrc}, expected ${expectedLogo}`);
+        }
+        if (!panel.artLoaded || !panel.artAlt) fail(`${tag}: panel logo for ${key} is missing or has no alt text`);
+        if (!panel.closeLabel) fail(`${tag}: panel close button has no label`);
+        if (!panel.focusInside) fail(`${tag}: focus did not move into the panel for ${key}`);
+        if (panel.scrollsSideways) fail(`${tag}: install panel scrolls sideways for ${key}`);
+        if (panel.offscreen) fail(`${tag}: install panel is off screen for ${key}`);
+        if (viewport.width <= 420) {
+          const small = panel.targets.filter((item) => item.height < 44);
+          if (small.length) fail(`${tag}: panel target under 44px ${JSON.stringify(small)}`);
+        }
+
+        // HVAC panel screenshots at 390 and 1280.
+        if (key === "hvac") {
+          const shot = path.join(OUT, `install-hvac-${viewport.width}.png`);
+          await page.screenshot({ path: shot });
+          report.screenshots.push(path.relative(ROOT, shot));
+        }
+
+        // Escape closes the panel and returns focus to the Open button.
+        await page.keyboard.press("Escape");
+        await page.waitForTimeout(80);
+        const afterEscape = await page.evaluate((k) => {
+          const dialog = document.getElementById("install-panel");
+          const trigger = document.querySelector(`[data-install-open="${k}"]`);
+          return {
+            open: Boolean(dialog && dialog.open),
+            focusInside: Boolean(dialog && document.activeElement && dialog.contains(document.activeElement)),
+            focusBack: Boolean(trigger && document.activeElement === trigger)
+          };
+        }, key);
+        if (afterEscape.open || afterEscape.focusInside) fail(`${tag}: Escape did not close the install panel for ${key}`);
+        if (!afterEscape.focusBack) fail(`${tag}: focus did not return to the ${key} Open button after Escape`);
+
+        // The Close button and a tap outside both close the panel and return focus.
+        if (key === "hvac") {
+          await page.locator(`[data-install-open="${key}"]`).click();
+          await page.waitForTimeout(80);
+          await page.locator("[data-install-close]").click();
+          await page.waitForTimeout(80);
+          const afterClose = await page.evaluate((k) => {
+            const dialog = document.getElementById("install-panel");
+            const trigger = document.querySelector(`[data-install-open="${k}"]`);
+            return { open: Boolean(dialog && dialog.open), focusBack: Boolean(trigger && document.activeElement === trigger) };
+          }, key);
+          if (afterClose.open) fail(`${tag}: Close button did not close the install panel`);
+          if (!afterClose.focusBack) fail(`${tag}: focus did not return to the Open button after Close`);
+
+          await page.locator(`[data-install-open="${key}"]`).click();
+          await page.waitForTimeout(80);
+          await page.mouse.click(4, 4);
+          await page.waitForTimeout(80);
+          const afterOutside = await page.evaluate((k) => {
+            const dialog = document.getElementById("install-panel");
+            const trigger = document.querySelector(`[data-install-open="${k}"]`);
+            return { open: Boolean(dialog && dialog.open), focusBack: Boolean(trigger && document.activeElement === trigger) };
+          }, key);
+          if (afterOutside.open) fail(`${tag}: tapping outside did not close the install panel`);
+          if (!afterOutside.focusBack) fail(`${tag}: focus did not return to the Open button after tapping outside`);
+        }
+      }
     }
 
     if (pageName === "index.html" && viewport.name === "phone") {
@@ -309,7 +460,7 @@ for (const pageName of PAGES) {
         fail(`${tag}: tagline text is "${tagline}"`);
       }
       for (const key of Object.keys(EXPECTED_APPS)) {
-        if (!appLinks.some((link) => link.app === key)) fail(`${tag}: missing app link ${key}`);
+        if (!data.installButtons.some((button) => button.key === key)) fail(`${tag}: missing Open button ${key}`);
       }
       const dental = data.images.filter((img) => /dental/i.test(img.src || ""));
       if (dental.length) fail(`${tag}: dental asset is shown on the home page`);
@@ -369,7 +520,7 @@ for (const pageName of PAGES) {
       focusCheck,
       contactSlots: data.contactSlots,
       mailtoLinks: data.mailtoLinks,
-      appLinks: appLinks.map((l) => ({ app: l.app, href: l.href, target: l.target, rel: l.rel }))
+      installButtons: data.installButtons
     };
 
     console.log(`${consoleOk && overflowOk && imagesOk && h1Ok && landmarksOk && tooSmall.length === 0 && focusCheck.ok ? "PASS" : "CHECK"} ${tag}: h1=${data.h1s.length} imgs=${data.images.length} links=${data.links.length} minTarget=${Math.min(...data.interactive.filter((i) => !i.skipLink).map((i) => i.height))}px overflow=${data.clippedOverflow.length} console=${consoleErrors.length + pageErrors.length}`);

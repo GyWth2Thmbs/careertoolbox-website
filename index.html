@@ -94,7 +94,7 @@
             <div class="app-card__body">
               <h3 id="app-hvac-title">HVAC</h3>
               <p>Equipment specs, readings, parts, photo mark-up and checklists.</p>
-              <a class="btn app-card__btn" href="https://equipment-tracker-tau.vercel.app" target="_blank" rel="noopener noreferrer" data-app-link="hvac">Open HVAC<span class="sr-only"> (opens in a new tab)</span></a>
+              <button type="button" class="btn app-card__btn" data-install-open="hvac" aria-haspopup="dialog" aria-controls="install-panel">Open HVAC</button>
             </div>
           </article>
 
@@ -103,7 +103,7 @@
             <div class="app-card__body">
               <h3 id="app-plumbing-title">Plumbing</h3>
               <p>Sites, equipment, service notes, backflow tests, photos and files.</p>
-              <a class="btn app-card__btn" href="https://plumbing-helper.vercel.app" target="_blank" rel="noopener noreferrer" data-app-link="plumbing">Open Plumbing<span class="sr-only"> (opens in a new tab)</span></a>
+              <button type="button" class="btn app-card__btn" data-install-open="plumbing" aria-haspopup="dialog" aria-controls="install-panel">Open Plumbing</button>
             </div>
           </article>
 
@@ -112,10 +112,12 @@
             <div class="app-card__body">
               <h3 id="app-electrical-title">Electrical</h3>
               <p>Jobs, gear and circuits, notes, tools, materials and certifications.</p>
-              <a class="btn app-card__btn" href="https://electrician-helper.vercel.app" target="_blank" rel="noopener noreferrer" data-app-link="electrical">Open Electrical<span class="sr-only"> (opens in a new tab)</span></a>
+              <button type="button" class="btn app-card__btn" data-install-open="electrical" aria-haspopup="dialog" aria-controls="install-panel">Open Electrical</button>
             </div>
           </article>
         </div>
+
+        <p class="app-note">Install any app on your phone. Tap an app to see how.</p>
       </div>
     </section>
 
@@ -208,5 +210,50 @@
       </div>
     </div>
   </footer>
+
+  <dialog class="install-panel" id="install-panel" aria-labelledby="install-title" aria-describedby="install-intro">
+    <div class="install-panel__inner">
+      <div class="install-panel__top">
+        <div class="install-panel__id">
+          <img class="install-panel__art" data-install-art src="assets/img/app-hvac.webp" width="372" height="248" alt="">
+          <div>
+            <p class="kicker">Install the app</p>
+            <h2 id="install-title" data-install-title>Install Career Toolbox HVAC</h2>
+          </div>
+        </div>
+        <button type="button" class="install-panel__close" data-install-close aria-label="Close install steps">Close</button>
+      </div>
+
+      <p class="install-panel__intro" id="install-intro">Keep the app on your home screen. Pick your phone below, then open the app and install it.</p>
+
+      <div class="install-steps">
+        <section class="install-step-group" aria-labelledby="install-iphone">
+          <h3 id="install-iphone">iPhone or iPad</h3>
+          <ol>
+            <li>Open the app in Safari. On iPhone, it must be Safari, not Chrome.</li>
+            <li>Tap the Share button.</li>
+            <li>Tap &ldquo;Add to Home Screen&rdquo;, then tap Add.</li>
+          </ol>
+        </section>
+        <section class="install-step-group" aria-labelledby="install-android">
+          <h3 id="install-android">Android</h3>
+          <ol>
+            <li>Open the app in Chrome.</li>
+            <li>Tap the three dot menu.</li>
+            <li>Tap &ldquo;Install app&rdquo; or &ldquo;Add to Home screen&rdquo;, then tap Install.</li>
+          </ol>
+        </section>
+        <section class="install-step-group" aria-labelledby="install-computer">
+          <h3 id="install-computer">Computer</h3>
+          <p>On a computer, use the Install image in the Chrome address bar.</p>
+        </section>
+      </div>
+
+      <div class="install-panel__actions">
+        <a class="btn btn--copper" data-install-link href="https://equipment-tracker-tau.vercel.app" target="_blank" rel="noopener noreferrer">Open the app and install<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="install-panel__plain" data-install-link href="https://equipment-tracker-tau.vercel.app" target="_blank" rel="noopener noreferrer">Just open in the browser</a>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
